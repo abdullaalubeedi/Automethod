@@ -1,0 +1,19 @@
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { Button } from "@/components/ui/button";
+
+export default function OfferReviewModal({ open, onClose }: { open: boolean; onClose: () => void }) {
+  return (
+    <Dialog open={open} onOpenChange={onClose}>
+      <DialogContent>
+        <DialogHeader>
+          <DialogTitle>Review Offer</DialogTitle>
+        </DialogHeader>
+        <div>
+          <p>Offer Amount: $46,500 CAD</p>
+          <Button>Accept</Button>
+          <Button>Reject</Button>
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
+}

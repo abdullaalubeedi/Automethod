@@ -1,0 +1,13 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+export default function DealerDashboard() {
+  return (
+    <div className="min-h-screen bg-slate-50 p-8">
+      <header className="flex justify-between items-center mb-8">
+        <h1 className="text-2xl font-semibold text-slate-900">Dealer Dashboard</h1>
+        <Button>New Listing</Button>
+      </header>
+    </div>
+  );
+}

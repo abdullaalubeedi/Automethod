@@ -1,0 +1,8 @@
+import { Request, Response, NextFunction } from 'express';
+
+export const verifiedDealerOnly = (req: Request, res: Response, next: NextFunction) => {
+  if (!req.user?.dealer?.verified) {
+    return res.status(403).json({ message: 'Dealer not verified' });
+  }
+  next();
+};
